@@ -48,3 +48,41 @@ __Compare the cost/effort of the change under each approach__
 
 
 ## TASK 2
+### Overall 
+
+At first, QuickBuild might look like a "lightweight" or agile team, because it has almost no documentation. However, the lecture explained that a lightweight process still has discipline. It relies on tacit knowledge that is shared through constant, face-to-face contact between the team and the customer, and on frequent delivery and feedback. At QuickBuild, the knowledge is only in the team lead's head, developers never talk to the client, and there is no regular check on the work. So, in my view, most of QuickBuild's problems come from **having no process at all**, not from choosing the wrong kind of process. The answer is not a heavyweight process with large documents and formal sign-offs, which would be too expensive for a four-person team, but a small amount of agile discipline.
+
+## Weakness 1: Requirements are only passed on verbally and from memory
+
+**What happens:** the client tells the team lead what they want, and the team lead repeats it to the developers from memory in a Monday chat message. There is no shared written specification, so developers either guess or ask the team lead, who may not remember correctly. As a result, several features were shipped late because a "bug" was really a misunderstood requirement.
+
+**Diagnosis: absence of any process.** This is not a case of "working software over comprehensive documentation". Agile reduces documentation, but it replaces it with direct communication: the principles say that business people and developers must work together daily, and that face-to-face conversation is the best way to share information. At QuickBuild, the developers never speak to the client, and the requirement passes through one person's memory, so information is lost. A disciplined agile process would prevent this by writing each requirement as a short user story with acceptance criteria and by showing the client working software regularly.
+
+**Low-cost improvement:** write every requirement as a user story with two or three acceptance criteria on a free shared board (for example, GitHub Issues or Trello), and ask the client to confirm it by email or in a short call before work starts.
+
+## Weakness 2: No code review and almost no testing
+
+**What happens:** code is pushed directly to the main branch and goes live without another developer looking at it. Testing is only the original developer trying the feature once before moving on.
+
+**Diagnosis: absence of any process.** This is a missing validation activity, one of the four basic process activities from Week 1. Agile does not mean less quality. The Manifesto says that quality must be retained while embracing change, and one of the principles is "continuous attention to technical excellence and good design". Agile methods such as XP use practices like pair programming, test-first development and continuous integration for this reason. A disciplined lightweight process would therefore catch most of these defects before they reach the client.
+
+**Low-cost improvement:** protect the main branch so that every change needs a pull request approved by one other developer, and add a simple "definition of done": the reviewer checks the feature against its acceptance criteria before it is merged. GitHub branch protection is free and takes only a few minutes to set up.
+
+## Weakness 3: No changelog or release notes
+
+**What happens:** clients sometimes only find out that a feature has changed when it behaves differently.
+
+**Diagnosis: absence of any process.** This is a weakness in managing evolution and in communication with the customer. An agile process values customer collaboration and delivers working software frequently, usually with a demo or review at the end of each iteration, so the client would see every change before or when it is released. QuickBuild has neither the documents of a heavyweight process nor the regular customer contact of a lightweight one.
+
+**Low-cost improvement:** keep a short `CHANGELOG.md` file in the repository, updated in every pull request, and send the client a few lines of release notes (or give a 15-minute demo) with each release.
+
+## Prioritised recommendations (MoSCoW)
+
+| Priority | Improvement | Reason |
+|---|---|---|
+| **Must have** | Written user stories with acceptance criteria, confirmed by the client | This is the root cause of the late features. It also supports the other two improvements, because reviewers need criteria to check against and release notes can be written from the stories. |
+| **Should have** | Pull requests with one reviewer and a simple definition of done | This will stop many defects from reaching the client, but the team can still deliver without it in the short term. |
+| **Could have** | Changelog and short release notes for the client | Useful for trust and transparency, and cheap to do, but the problem will already be smaller once the client confirms each story. |
+
+**Which one I would make first:** the user stories, because misunderstood verbal requirements are the only weakness that the handout links directly to late delivery. It also costs almost nothing: a free tool and about ten minutes per feature.
+
