@@ -1,5 +1,5 @@
 # Week 3 Portfolio
-Summary of week 3.  
+This week, I compared how waterfall and 2-week increments handle a mid-project change at CampusEats. In waterfall, documents, sign-offs and tests must all be redone, and mistakes are found late. Increments absorb the change with a few user stories and quick testing. I also analysed QuickBuild, whose problems come from having no process, and suggested low-cost fixes: user stories, code review and a changelog.
 .
 
 ## TASK 1
