@@ -109,3 +109,27 @@ These four stories together make one small flow that a real user could try. Two 
 
 I = Independent, N = Negotiable, V = Valuable, E = Estimable, S = Small, T = Testable
 
+
+## Task 3
+
+### The practice
+
+In Test-Driven Development (TDD), the developer writes a small automated test **before** writing the code. The cycle is called **Red, Green, Refactor**:
+
+1. **Red:** write a test for the next small piece of behaviour and watch it fail.
+2. **Green:** write just enough code to make the test pass.
+3. **Refactor:** clean up the code while all the tests still pass.
+
+The discipline that TDD adds is that every piece of behaviour has a test from the start. When tests are written afterwards, they are often skipped when the team is busy.
+
+### A real-world example
+
+Nagappan and colleagues (2008) studied four industrial teams that adopted TDD, three at Microsoft and one at IBM. Compared with similar projects that did not use TDD, the pre-release defect density of the four products fell by roughly 40% to 90%. However, the teams' managers estimated that the initial development time increased by about 15% to 35%.
+
+### How TDD would help my sprint stay sustainable at speed
+
+In my simulation, story 2 (booking a slot) grew because of a hidden problem with double bookings. With TDD, I would start by writing a failing test such as "two players cannot book the same slot", so the hidden rule would appear at the beginning of the work instead of in the middle of the sprint. The tests then act as a safety net, so later stories like cancelling or blocking a pitch can change the booking code without breaking it, and the team can keep a constant pace instead of slowing down to fix bugs. The cost is extra time at the start, so the sprint plan and the WIP limit should include time for writing tests.
+
+### Source
+
+Nagappan, N., Maximilien, E.M., Bhat, T. and Williams, L. (2008) 'Realizing quality improvement through test driven development: results and experiences of four industrial teams', *Empirical Software Engineering*, 13(3), pp. 289–302. Available at: <https://doi.org/10.1007/s10664-008-9062-z>
