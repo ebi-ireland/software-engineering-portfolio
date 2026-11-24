@@ -62,3 +62,50 @@ These four stories together make one small flow that a real user could try. Two 
 - **What went well:** The WIP limit stopped me from starting too many stories at once. As a result, three stories were fully finished, instead of four stories being half finished. The sprint goal also helped me decide what was important.
 - **What did not go well:** I under-estimated story 2. Double bookings were a hidden problem, so story 3 was not finished and the sprint goal was only partly met.
 - **One action for next time:** Before estimating, I will write two or three acceptance criteria for each story. This should reveal hidden work, such as double bookings, during planning instead of in the middle of the sprint.
+
+
+## Task 2
+
+
+### User stories
+
+| # | Role | User story |
+|---|---|---|
+| US1 | Student | As a student, I want to view my personal weekly timetable, so that I know where I need to be each day. |
+| US2 | Student | As a student, I want to see the room and the lecturer for each class, so that I can find the right place and contact the right person. |
+| US3 | Student | As a student, I want to get a notification when one of my classes is rescheduled or cancelled, so that I do not travel to campus for nothing. |
+| US4 | Student | As a student, I want to swap into another lab or tutorial slot when mine clashes with another commitment, so that I can still attend every class. |
+| US5 | Student | As a student, I want to export my timetable to my phone's calendar app, so that I can see my classes together with my other plans. |
+| US6 | Lecturer | As a lecturer, I want to mark a class as cancelled or relocated, so that my students get the correct information quickly. |
+| US7 | Administrator | As an administrator, I want to see which timetable slots are over capacity, so that I can add rooms or move students before it becomes a problem. |
+
+## Acceptance criteria
+
+**US3: Notification when a class changes**
+
+1. Given I am enrolled in a class, when the lecturer marks it as cancelled or relocated, then I receive a notification within five minutes.
+2. The notification shows the module name, the original date and time, and the new time or room if the class was moved.
+3. Students who are not enrolled in that class do not receive the notification.
+4. If I have turned notifications off, the change is still highlighted in my timetable.
+
+**US4: Swap into another lab or tutorial slot**
+
+1. I can only see other slots for the same module that still have free places.
+2. When I choose a new slot, my timetable updates immediately and my place in the old slot is released.
+3. I cannot choose a slot that clashes with another of my classes, and the system explains why.
+4. If the slot becomes full while I am choosing, I see a clear message and no change is made.
+
+## INVEST self-check
+
+| Story | I | N | V | E | S | T | Note |
+|---|---|---|---|---|---|---|---|
+| US1 | Yes | Yes | Yes | Yes | Yes | Yes | A good first story, because many other stories build on it. |
+| US2 | Yes | Yes | Yes | Yes | Yes | Yes | Could be combined with US1 if the team finds it too small. |
+| US3 | Partly | Yes | Yes | Yes | Yes | Yes | Depends on US6, because a lecturer must mark the change first. |
+| US4 | Yes | Yes | Yes | Partly | **No** | Yes | Probably too large. It could be split into "see free alternative slots" and "confirm a swap". |
+| US5 | Yes | Yes | Yes | Partly | Yes | Yes | Hard to estimate until the team chooses a calendar format (for example, iCal). |
+| US6 | Yes | Yes | Yes | Yes | Yes | Yes | |
+| US7 | Yes | Yes | Yes | Yes | Yes | Yes | |
+
+I = Independent, N = Negotiable, V = Valuable, E = Estimable, S = Small, T = Testable
+
