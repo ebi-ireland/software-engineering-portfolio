@@ -74,3 +74,14 @@ My score for usability mainly reflects the user view of quality: I judged the ap
 
 - **QA activity (prevents the weakness):** add a *performance budget* to the team's design standard. Every new feature must state its maximum battery and CPU use, and design reviews use a performance checklist before coding starts.
 - **QC activity (detects the weakness):** before each release, run a one-hour navigation test on two reference phones and compare the battery drain and loading times with the budget. Any release that is over the budget is not shipped.
+
+## Task 4: Standards for a Small Team
+
+**Scenario:** a four-person student team is building the next release of the Google Maps mobile app (an imaginary project for this task).
+
+| Type | Standard | ISO/IEC 25010 characteristic it protects | How QA checks the standard is followed | How QC checks the product meets it |
+|---|---|---|---|---|
+| Product | Every screen uses the team's shared UI component library. Icons always have a text label, and the main map screen shows no more than five main buttons. | Usability | At each sprint review, one team member audits the new designs against the UI guide and records any screens that skipped the design review. | A short usability test with five users per release, for example "find the offline maps setting in under 30 seconds". At least four out of five users must succeed. |
+| Product | Performance budget: navigation mode uses no more than an agreed amount of battery per hour on a reference phone, and the map screen loads in under two seconds on a 4G connection. | Performance Efficiency | During sprint planning, check that every new feature ticket includes a performance budget, and that the performance test step exists in the release checklist. | An automated test on real devices measures battery use and loading time for each release candidate, and compares them with the budget. |
+| Process | Every change is reviewed by another team member through a pull request with a short checklist, which includes a privacy question: "Does this change collect or store location data?" | Security, Reliability | Once a month, one member checks a sample of merged pull requests to confirm that each one has an approval and a completed checklist. | A security scan and a test that checks location data never appears in the app's logs or crash reports. |
+| Process | Every defect is logged in the issue tracker with a severity level. Defects are triaged every week, and any crash defect is fixed before new features are started. | Reliability | At the weekly triage meeting, check that every new defect has a severity and an owner, and that no open crash defect is older than one week. | Measure the crash-free session rate in the beta version (for example, at least 99.5%) before each public release. |
